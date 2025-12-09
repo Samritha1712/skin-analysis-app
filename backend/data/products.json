@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Cetaphil Gentle Skin Cleanser",
+    "brand": "Cetaphil",
+    "skin_type": "all",
+    "category": "cleanser",
+    "description": "Soap-free, fragrance-free cleanser suitable for all skin types including sensitive.",
+    "amazon_url": "https://www.amazon.in/dp/B00F9LQUXC",
+    "nykaa_url": "https://www.nykaa.com/cetaphil-gentle-skin-cleanser/p/8739",
+    "price": 325.0
+  },
+  {
+    "id": 2,
+    "name": "Neutrogena Hydro Boost Water Gel",
+    "brand": "Neutrogena",
+    "skin_type": "oily",
+    "category": "moisturizer",
+    "description": "Oil-free gel moisturizer that hydrates without clogging pores.",
+    "amazon_url": "https://www.amazon.in/dp/B072DS2RS3",
+    "nykaa_url": "https://www.nykaa.com/neutrogena-hydro-boost-water-gel/p/255829",
+    "price": 950.0
+  },
+  {
+    "id": 3,
+    "name": "CeraVe Moisturizing Cream",
+    "brand": "CeraVe",
+    "skin_type": "dry",
+    "category": "moisturizer",
+    "description": "Rich cream with ceramides and hyaluronic acid for dry skin.",
+    "amazon_url": "https://www.amazon.in/dp/B00TTD9BRC",
+    "nykaa_url": "",
+    "price": 1499.0
+  },
+  {
+    "id": 4,
+    "name": "Minimalist 2% Salicylic Acid Serum",
+    "brand": "Minimalist",
+    "skin_type": "oily",
+    "category": "serum",
+    "description": "Exfoliating serum helps unclog pores and control acne.",
+    "amazon_url": "https://www.amazon.in/dp/B08MZ6KJQG",
+    "nykaa_url": "https://www.nykaa.com/minimalist-2-salicylic-acid-serum/p/1217120",
+    "price": 549.0
+  },
+  {
+    "id": 5,
+    "name": "Simple Kind To Skin Refreshing Facial Wash",
+    "brand": "Simple",
+    "skin_type": "sensitive",
+    "category": "cleanser",
+    "description": "No perfume and no color; gentle for sensitive skin.",
+    "amazon_url": "https://www.amazon.in/dp/B00BBLI8SS",
+    "nykaa_url": "https://www.nykaa.com/simple-kind-to-skin-refreshing-facial-wash/p/287606",
+    "price": 325.0
+  },
+  {
+    "id": 6,
+    "name": "Plum Green Tea Oil-Free Moisturizer",
+    "brand": "Plum",
+    "skin_type": "combination",
+    "category": "moisturizer",
+    "description": "Lightweight moisturizer specially for oily and combination skin.",
+    "amazon_url": "https://www.amazon.in/dp/B07W8Y9K7L",
+    "nykaa_url": "https://www.nykaa.com/plum-green-tea-oil-free-moisturizer/p/968274",
+    "price": 470.0
+  },
+  {
+    "id": 7,
+    "name": "La Roche-Posay Anthelios XL SPF 50+",
+    "brand": "La Roche-Posay",
+    "skin_type": "all",
+    "category": "sunscreen",
+    "description": "High-protection sunscreen suitable for most skin types.",
+    "amazon_url": "https://www.amazon.in/dp/B00IUV61NG",
+    "nykaa_url": "https://www.nykaa.com/la-roche-posay-anthelios-xl-spf-50-tinted-fluid/p/29281",
+    "price": 1999.0
+  },
+  {
+    "id": 8,
+    "name": "Mamaearth Vitamin C Face Wash",
+    "brand": "Mamaearth",
+    "skin_type": "normal",
+    "category": "cleanser",
+    "description": "Brightening face wash with vitamin C and turmeric.",
+    "amazon_url": "https://www.amazon.in/dp/B07VFH9S6B",
+    "nykaa_url": "https://www.nykaa.com/mamaearth-vitamin-c-face-wash/p/746918",
+    "price": 259.0
+  }
+]
